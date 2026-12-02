@@ -1,0 +1,3812 @@
+[
+  {
+    "seq": 1,
+    "request": {
+      "method": "GET",
+      "path": "/api/health",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "app": "合同风险条款审查台",
+        "modules": 18
+      }
+    }
+  },
+  {
+    "seq": 2,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/versions",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "items": [
+          {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "readable": true,
+            "correction_note": "旧版：说明栏赔偿期限推荐上限为 30 天。",
+            "created_at": "2026-12-02T01:50:56+00:00"
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  {
+    "seq": 3,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-JIA-25",
+        "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+        "filled_by": "甲",
+        "party": "华北智造设备有限公司",
+        "amount": 4800000,
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "values": {
+          "赔偿期限": 25,
+          "赔偿上限金额": 800000,
+          "赔偿范围": "包括因违约造成的直接损失及合理维权费用"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-JIA-25 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-JIA-25",
+          "draft_no": "DRAFT-0001",
+          "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+          "filled_by": "甲",
+          "party": "华北智造设备有限公司",
+          "amount": "4800000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 25,
+            "赔偿上限金额": 800000,
+            "赔偿范围": "包括因违约造成的直接损失及合理维权费用"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 4,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-JIA-25/precheck",
+      "body": {
+        "actor": "法务-张",
+        "interrupt_after_receipt": true
+      }
+    },
+    "response": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "code": "RESPONSE_INTERRUPTED_AFTER_RECEIPT",
+          "message": "预检回执已生成并持久化，但报告响应在返回途中中断；请从原草稿找回回执。",
+          "draft_id": "DRF-JIA-25",
+          "receipt_id": "RCP-EF3065D7875D"
+        }
+      }
+    }
+  },
+  {
+    "seq": 5,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/drafts/DRF-JIA-25/receipts",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "items": [
+          {
+            "receipt_id": "RCP-EF3065D7875D",
+            "report_id": "RPT-17860F592BDA",
+            "draft_id": "DRF-JIA-25",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "submitted_body_hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "verdict": "PASS",
+            "decision": "ALLOW",
+            "report": {
+              "report_id": "RPT-17860F592BDA",
+              "generated_at": "2026-12-02T01:50:56+00:00",
+              "schema": "template-instance-risk-report/v1",
+              "draft_ref": {
+                "draft_id": "DRF-JIA-25",
+                "draft_no": "DRAFT-0001",
+                "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+                "filled_by": "甲",
+                "party": "华北智造设备有限公司"
+              },
+              "template_ref": {
+                "template_code": "TPL-LIAB-CAP",
+                "template_name": "赔偿责任期限与上限标准模板",
+                "template_version_id": "TPL-LIAB-CAP::v1.0",
+                "version": "v1.0",
+                "owner": "陈负责人",
+                "released_at": "2026-10-15T09:00:00+08:00",
+                "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+                "source_basis": "draft_bound_immutable_template_version_snapshot",
+                "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+              },
+              "submitted_body": {
+                "hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+                "source_basis": "post_submission_body"
+              },
+              "guidance_snapshot": [
+                {
+                  "key": "赔偿期限",
+                  "label": "赔偿期限",
+                  "location": "模板说明栏",
+                  "recommended_max": 30,
+                  "unit": "天",
+                  "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                  "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+                },
+                {
+                  "key": "赔偿上限金额",
+                  "label": "赔偿上限金额",
+                  "location": "模板说明栏",
+                  "required": true,
+                  "unit": "元",
+                  "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                  "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+                }
+              ],
+              "cap_checks": [
+                {
+                  "key": "赔偿期限",
+                  "label": "赔偿期限（正文实际合同变量）",
+                  "actual": 25.0,
+                  "guidance_recommended_max": 30.0,
+                  "unit": "天",
+                  "result": "within_cap",
+                  "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                  "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+                }
+              ],
+              "placeholder_analysis": [
+                {
+                  "key": "赔偿期限",
+                  "label": "赔偿期限（正文实际合同变量）",
+                  "clause_id": "C1",
+                  "clause_title": "第1条 赔偿责任与上限",
+                  "rule_kind": "fill",
+                  "required": true,
+                  "value_type": "number",
+                  "submitted_value": 25,
+                  "state": "resolved_numeric"
+                },
+                {
+                  "key": "赔偿上限金额",
+                  "label": "赔偿上限金额",
+                  "clause_id": "C1",
+                  "clause_title": "第1条 赔偿责任与上限",
+                  "rule_kind": "fill",
+                  "required": true,
+                  "value_type": "number",
+                  "submitted_value": 800000,
+                  "state": "resolved_numeric"
+                },
+                {
+                  "key": "赔偿范围",
+                  "label": "赔偿范围口径",
+                  "clause_id": "C1",
+                  "clause_title": "第1条 赔偿责任与上限",
+                  "rule_kind": "fill",
+                  "required": true,
+                  "value_type": "text",
+                  "submitted_value": "包括因违约造成的直接损失及合理维权费用",
+                  "state": "resolved_text"
+                }
+              ],
+              "findings": [],
+              "issue_summary": {
+                "missing_key_values": 0,
+                "clause_risks": 0,
+                "over_cap": 0,
+                "explicit_gap": 0
+              },
+              "missing_key_variables": [],
+              "verdict": "PASS",
+              "verdict_label": "预检通过",
+              "registration_decision": "ALLOW",
+              "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+              "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+              "precheck_actor": "法务-张",
+              "receipt_id": "RCP-EF3065D7875D"
+            },
+            "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+            "template_snapshot": {
+              "version_id": "TPL-LIAB-CAP::v1.0",
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "guidance": [
+                {
+                  "key": "赔偿期限",
+                  "label": "赔偿期限",
+                  "location": "模板说明栏",
+                  "recommended_max": 30,
+                  "unit": "天",
+                  "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                  "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+                },
+                {
+                  "key": "赔偿上限金额",
+                  "label": "赔偿上限金额",
+                  "location": "模板说明栏",
+                  "required": true,
+                  "unit": "元",
+                  "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                  "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+                }
+              ],
+              "clauses": [
+                {
+                  "clause_id": "C1",
+                  "title": "第1条 赔偿责任与上限",
+                  "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+                },
+                {
+                  "clause_id": "C2",
+                  "title": "第2条 提示与效力",
+                  "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+                }
+              ],
+              "placeholders": [
+                {
+                  "key": "赔偿期限",
+                  "label": "赔偿期限（正文实际合同变量）",
+                  "kind": "fill",
+                  "required": true,
+                  "value_type": "number",
+                  "unit": "天",
+                  "clause_id": "C1",
+                  "guidance_key": "赔偿期限"
+                },
+                {
+                  "key": "赔偿上限金额",
+                  "label": "赔偿上限金额",
+                  "kind": "fill",
+                  "required": true,
+                  "value_type": "number",
+                  "unit": "元",
+                  "clause_id": "C1",
+                  "guidance_key": "赔偿上限金额"
+                },
+                {
+                  "key": "赔偿范围",
+                  "label": "赔偿范围口径",
+                  "kind": "fill",
+                  "required": true,
+                  "value_type": "text",
+                  "clause_id": "C1",
+                  "gap_patterns": [
+                    "另行约定",
+                    "另行签订",
+                    "另行书面",
+                    "明确约定",
+                    "明确空缺",
+                    "不作约定",
+                    "不予约定",
+                    "暂不约定",
+                    "待补充协议",
+                    "双方另行"
+                  ]
+                }
+              ],
+              "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+            },
+            "seal": "hmac-sha256:dc80e7ee2bdc7498bc2018db0aa7f331e8c481b20edaa2255e75b2be45d0a240",
+            "interrupt_simulated": false,
+            "issued_at": "2026-12-02T01:50:56+00:00"
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  {
+    "seq": 6,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/reports/RPT-17860F592BDA",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "item": {
+          "report_id": "RPT-17860F592BDA",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-JIA-25",
+            "draft_no": "DRAFT-0001",
+            "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+            "filled_by": "甲",
+            "party": "华北智造设备有限公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 25.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 25,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 800000,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": "包括因违约造成的直接损失及合理维权费用",
+              "state": "resolved_text"
+            }
+          ],
+          "findings": [],
+          "issue_summary": {
+            "missing_key_values": 0,
+            "clause_risks": 0,
+            "over_cap": 0,
+            "explicit_gap": 0
+          },
+          "missing_key_variables": [],
+          "verdict": "PASS",
+          "verdict_label": "预检通过",
+          "registration_decision": "ALLOW",
+          "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+          "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+          "precheck_actor": "法务-张",
+          "receipt_id": "RCP-EF3065D7875D"
+        }
+      }
+    }
+  },
+  {
+    "seq": 7,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/receipts/RCP-EF3065D7875D",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "item": {
+          "receipt_id": "RCP-EF3065D7875D",
+          "report_id": "RPT-17860F592BDA",
+          "draft_id": "DRF-JIA-25",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "submitted_body_hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+          "verdict": "PASS",
+          "decision": "ALLOW",
+          "report": {
+            "report_id": "RPT-17860F592BDA",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-JIA-25",
+              "draft_no": "DRAFT-0001",
+              "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+              "filled_by": "甲",
+              "party": "华北智造设备有限公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v1.0",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 25.0,
+                "guidance_recommended_max": 30.0,
+                "unit": "天",
+                "result": "within_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 25,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 800000,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": "包括因违约造成的直接损失及合理维权费用",
+                "state": "resolved_text"
+              }
+            ],
+            "findings": [],
+            "issue_summary": {
+              "missing_key_values": 0,
+              "clause_risks": 0,
+              "over_cap": 0,
+              "explicit_gap": 0
+            },
+            "missing_key_variables": [],
+            "verdict": "PASS",
+            "verdict_label": "预检通过",
+            "registration_decision": "ALLOW",
+            "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+            "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+            "precheck_actor": "法务-张",
+            "receipt_id": "RCP-EF3065D7875D"
+          },
+          "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          },
+          "seal": "hmac-sha256:dc80e7ee2bdc7498bc2018db0aa7f331e8c481b20edaa2255e75b2be45d0a240",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 8,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/template-families/TPL-LIAB-CAP/correct-guidance",
+      "body": {
+        "corrections": {
+          "赔偿期限": {
+            "recommended_max": 60
+          }
+        },
+        "actor": "陈负责人",
+        "note": "甲已开始填合同后，负责人将说明栏推荐赔偿期限上限由30天更正为60天",
+        "new_version": "v2.0"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板说明已更正并发布新版本 v2.0（旧版本保持不变）",
+        "item": {
+          "version_id": "TPL-LIAB-CAP::v2.0",
+          "template_code": "TPL-LIAB-CAP",
+          "template_name": "赔偿责任期限与上限标准模板",
+          "version": "v2.0",
+          "owner": "陈负责人",
+          "released_at": "2026-12-02T01:50:56+00:00",
+          "guidance": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 60.0,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 60 天（更正后；仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "clauses": [
+            {
+              "clause_id": "C1",
+              "title": "第1条 赔偿责任与上限",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+            },
+            {
+              "clause_id": "C2",
+              "title": "第2条 提示与效力",
+              "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+            }
+          ],
+          "placeholders": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "天",
+              "clause_id": "C1",
+              "guidance_key": "赔偿期限"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "元",
+              "clause_id": "C1",
+              "guidance_key": "赔偿上限金额"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "clause_id": "C1",
+              "gap_patterns": [
+                "另行约定",
+                "另行签订",
+                "另行书面",
+                "明确约定",
+                "明确空缺",
+                "不作约定",
+                "不予约定",
+                "暂不约定",
+                "待补充协议",
+                "双方另行"
+              ]
+            }
+          ],
+          "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c",
+          "readable": true,
+          "correction_note": "甲已开始填合同后，负责人将说明栏推荐赔偿期限上限由30天更正为60天",
+          "created_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 9,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/versions/TPL-LIAB-CAP::v1.0",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "item": {
+          "version_id": "TPL-LIAB-CAP::v1.0",
+          "template_code": "TPL-LIAB-CAP",
+          "template_name": "赔偿责任期限与上限标准模板",
+          "version": "v1.0",
+          "owner": "陈负责人",
+          "released_at": "2026-10-15T09:00:00+08:00",
+          "guidance": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "clauses": [
+            {
+              "clause_id": "C1",
+              "title": "第1条 赔偿责任与上限",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+            },
+            {
+              "clause_id": "C2",
+              "title": "第2条 提示与效力",
+              "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+            }
+          ],
+          "placeholders": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "天",
+              "clause_id": "C1",
+              "guidance_key": "赔偿期限"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "元",
+              "clause_id": "C1",
+              "guidance_key": "赔偿上限金额"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "clause_id": "C1",
+              "gap_patterns": [
+                "另行约定",
+                "另行签订",
+                "另行书面",
+                "明确约定",
+                "明确空缺",
+                "不作约定",
+                "不予约定",
+                "暂不约定",
+                "待补充协议",
+                "双方另行"
+              ]
+            }
+          ],
+          "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "readable": true,
+          "correction_note": "旧版：说明栏赔偿期限推荐上限为 30 天。",
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "content_events": []
+        }
+      }
+    }
+  },
+  {
+    "seq": 10,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-BUQU",
+        "title": "乙经办·赔偿上限金额未填草稿",
+        "filled_by": "乙",
+        "party": "测试乙方公司",
+        "amount": 200000,
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "values": {
+          "赔偿期限": 20
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-BUQU 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-BUQU",
+          "draft_no": "DRAFT-0002",
+          "title": "乙经办·赔偿上限金额未填草稿",
+          "filled_by": "乙",
+          "party": "测试乙方公司",
+          "amount": "200000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 20
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 20 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:1d0f8449ec8ae18269aff5bc05177b8f65cdb97816ae010eb3404c61dad2220b",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 11,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-BUQU/precheck",
+      "body": {
+        "actor": "法务-张"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板实例责任预检完成，风险报告与回执已生成",
+        "receipt": {
+          "receipt_id": "RCP-4315639D730F",
+          "report_id": "RPT-1564490E9F0A",
+          "draft_id": "DRF-BUQU",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "submitted_body_hash": "sha256:1d0f8449ec8ae18269aff5bc05177b8f65cdb97816ae010eb3404c61dad2220b",
+          "verdict": "MISSING",
+          "decision": "BLOCK_MISSING",
+          "report": {
+            "report_id": "RPT-1564490E9F0A",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-BUQU",
+              "draft_no": "DRAFT-0002",
+              "title": "乙经办·赔偿上限金额未填草稿",
+              "filled_by": "乙",
+              "party": "测试乙方公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v1.0",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:1d0f8449ec8ae18269aff5bc05177b8f65cdb97816ae010eb3404c61dad2220b",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 20 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 20.0,
+                "guidance_recommended_max": 30.0,
+                "unit": "天",
+                "result": "within_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 20,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": null,
+                "state": "unresolved"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": null,
+                "state": "unresolved"
+              }
+            ],
+            "findings": [
+              {
+                "finding_id": "F-MISS-赔偿上限金额",
+                "category": "missing_value",
+                "category_label": "缺值·关键变量待补",
+                "severity": "待补",
+                "blocker": true,
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "variable_key": "赔偿上限金额",
+                "message": "「第1条 赔偿责任与上限」下关键变量「赔偿上限金额」（赔偿上限金额）尚未填写，正文仍保留占位标记；该变量须标明待补，缺少关键值不得视为预检通过，不能据此办理合同登记。",
+                "evidence": {
+                  "body_excerpt": "1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元",
+                  "unresolved_marker": "{{赔偿上限金额}}",
+                  "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                  "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+                },
+                "action_hint": "退回起草人补全该关键变量后重新发起预检。"
+              },
+              {
+                "finding_id": "F-MISS-赔偿范围",
+                "category": "missing_value",
+                "category_label": "缺值·关键变量待补",
+                "severity": "待补",
+                "blocker": true,
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "variable_key": "赔偿范围",
+                "message": "「第1条 赔偿责任与上限」下关键变量「赔偿范围口径」（赔偿范围）尚未填写，正文仍保留占位标记；该变量须标明待补，缺少关键值不得视为预检通过，不能据此办理合同登记。",
+                "evidence": {
+                  "body_excerpt": "赔偿范围的具体口径为：{{赔偿范围}}",
+                  "unresolved_marker": "{{赔偿范围}}",
+                  "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                  "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+                },
+                "action_hint": "退回起草人补全该关键变量后重新发起预检。"
+              }
+            ],
+            "issue_summary": {
+              "missing_key_values": 2,
+              "clause_risks": 0,
+              "over_cap": 0,
+              "explicit_gap": 0
+            },
+            "missing_key_variables": [
+              {
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额"
+              },
+              {
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "key": "赔偿范围",
+                "label": "赔偿范围口径"
+              }
+            ],
+            "verdict": "MISSING",
+            "verdict_label": "关键值待补（预检不通过）",
+            "registration_decision": "BLOCK_MISSING",
+            "decision_reason": "存在 2 个同一条下未填写的关键变量（待补）；缺少关键值不能视为预检通过，合同登记闸门关闭。",
+            "report_hash": "sha256:a1e5c172b16145ce512b141ad8765c125b8e2d2d3971fad4747a002a3c6b1b14",
+            "precheck_actor": "法务-张",
+            "receipt_id": "RCP-4315639D730F"
+          },
+          "report_hash": "sha256:a1e5c172b16145ce512b141ad8765c125b8e2d2d3971fad4747a002a3c6b1b14",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          },
+          "seal": "hmac-sha256:87e8647a6821ebe6b480158c5aca1cfd8d723ea40f62debb7873dd7e31ee2943",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 12,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-BUQU/register",
+      "body": {
+        "idempotency_key": "DRILL-REG-BUQU-1",
+        "registrant": "张法务"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": false,
+        "replay": false,
+        "gate": "BLOCK_MISSING",
+        "message": "预检报告结论为「关键值待补」：第1条 赔偿责任与上限·赔偿上限金额、第1条 赔偿责任与上限·赔偿范围口径；缺值不得办理登记。",
+        "draft": {
+          "draft_id": "DRF-BUQU",
+          "draft_no": "DRAFT-0002",
+          "title": "乙经办·赔偿上限金额未填草稿",
+          "filled_by": "乙",
+          "party": "测试乙方公司",
+          "amount": "200000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 20
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 20 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:1d0f8449ec8ae18269aff5bc05177b8f65cdb97816ae010eb3404c61dad2220b",
+          "status": "已预检",
+          "last_receipt_id": "RCP-4315639D730F",
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        },
+        "evidence": {
+          "evidence_ok": true,
+          "reusable": true,
+          "basis": "sealed_evidence_plus_live_crosscheck",
+          "crosscheck": "match",
+          "checks": {
+            "report_hash_match": true,
+            "seal_valid": true,
+            "template_snapshot_hash_match": true,
+            "body_hash_match": true,
+            "draft_binding_match": true,
+            "version_binding_match": true,
+            "live_crosscheck": true
+          },
+          "reasons": [],
+          "summary": "模板原文已恢复可读，旧版快照与原文哈希交叉一致；证据有效。"
+        },
+        "report": {
+          "report_id": "RPT-1564490E9F0A",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-BUQU",
+            "draft_no": "DRAFT-0002",
+            "title": "乙经办·赔偿上限金额未填草稿",
+            "filled_by": "乙",
+            "party": "测试乙方公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:1d0f8449ec8ae18269aff5bc05177b8f65cdb97816ae010eb3404c61dad2220b",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 20 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 20.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 20,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": null,
+              "state": "unresolved"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": null,
+              "state": "unresolved"
+            }
+          ],
+          "findings": [
+            {
+              "finding_id": "F-MISS-赔偿上限金额",
+              "category": "missing_value",
+              "category_label": "缺值·关键变量待补",
+              "severity": "待补",
+              "blocker": true,
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "variable_key": "赔偿上限金额",
+              "message": "「第1条 赔偿责任与上限」下关键变量「赔偿上限金额」（赔偿上限金额）尚未填写，正文仍保留占位标记；该变量须标明待补，缺少关键值不得视为预检通过，不能据此办理合同登记。",
+              "evidence": {
+                "body_excerpt": "1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元",
+                "unresolved_marker": "{{赔偿上限金额}}",
+                "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+              },
+              "action_hint": "退回起草人补全该关键变量后重新发起预检。"
+            },
+            {
+              "finding_id": "F-MISS-赔偿范围",
+              "category": "missing_value",
+              "category_label": "缺值·关键变量待补",
+              "severity": "待补",
+              "blocker": true,
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "variable_key": "赔偿范围",
+              "message": "「第1条 赔偿责任与上限」下关键变量「赔偿范围口径」（赔偿范围）尚未填写，正文仍保留占位标记；该变量须标明待补，缺少关键值不得视为预检通过，不能据此办理合同登记。",
+              "evidence": {
+                "body_excerpt": "赔偿范围的具体口径为：{{赔偿范围}}",
+                "unresolved_marker": "{{赔偿范围}}",
+                "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+              },
+              "action_hint": "退回起草人补全该关键变量后重新发起预检。"
+            }
+          ],
+          "issue_summary": {
+            "missing_key_values": 2,
+            "clause_risks": 0,
+            "over_cap": 0,
+            "explicit_gap": 0
+          },
+          "missing_key_variables": [
+            {
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额"
+            },
+            {
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "key": "赔偿范围",
+              "label": "赔偿范围口径"
+            }
+          ],
+          "verdict": "MISSING",
+          "verdict_label": "关键值待补（预检不通过）",
+          "registration_decision": "BLOCK_MISSING",
+          "decision_reason": "存在 2 个同一条下未填写的关键变量（待补）；缺少关键值不能视为预检通过，合同登记闸门关闭。",
+          "report_hash": "sha256:a1e5c172b16145ce512b141ad8765c125b8e2d2d3971fad4747a002a3c6b1b14",
+          "precheck_actor": "法务-张",
+          "receipt_id": "RCP-4315639D730F"
+        }
+      }
+    }
+  },
+  {
+    "seq": 13,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-OLD-45",
+        "title": "旧模板关联草稿·赔偿期限45天",
+        "filled_by": "甲",
+        "party": "旧模板客户公司",
+        "amount": 3000000,
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "values": {
+          "赔偿期限": 45,
+          "赔偿上限金额": 600000,
+          "赔偿范围": "包括直接损失"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-OLD-45 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-OLD-45",
+          "draft_no": "DRAFT-0003",
+          "title": "旧模板关联草稿·赔偿期限45天",
+          "filled_by": "甲",
+          "party": "旧模板客户公司",
+          "amount": "3000000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 45,
+            "赔偿上限金额": 600000,
+            "赔偿范围": "包括直接损失"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 600000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 14,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-OLD-45/precheck",
+      "body": {}
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板实例责任预检完成，风险报告与回执已生成",
+        "receipt": {
+          "receipt_id": "RCP-93B21F92274F",
+          "report_id": "RPT-A0A5D58C9214",
+          "draft_id": "DRF-OLD-45",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "submitted_body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+          "verdict": "CLAUSE_RISK",
+          "decision": "RISK_REVIEW",
+          "report": {
+            "report_id": "RPT-A0A5D58C9214",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-OLD-45",
+              "draft_no": "DRAFT-0003",
+              "title": "旧模板关联草稿·赔偿期限45天",
+              "filled_by": "甲",
+              "party": "旧模板客户公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v1.0",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 600000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 45.0,
+                "guidance_recommended_max": 30.0,
+                "unit": "天",
+                "result": "over_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 45,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 600000,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": "包括直接损失",
+                "state": "resolved_text"
+              }
+            ],
+            "findings": [
+              {
+                "finding_id": "F-CAP-赔偿期限",
+                "category": "clause_over_cap",
+                "category_label": "条款风险·正文期限超出说明栏推荐上限",
+                "severity": "中风险",
+                "blocker": false,
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "variable_key": "赔偿期限",
+                "message": "说明栏「模板说明栏」给出的赔偿期限推荐上限为 30天，该期限仅是填写提示；但提交正文已明确约定赔偿期限为 45天，超出推荐上限 15天，提示条款风险，须法务复核或退回调整。",
+                "evidence": {
+                  "body_excerpt": "1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算",
+                  "body_value": 45.0,
+                  "body_unit": "天",
+                  "guidance_max": 30.0,
+                  "guidance_unit": "天",
+                  "guidance_excerpt": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。",
+                  "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                  "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                  "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+                },
+                "action_hint": "法务核对正文第C1条实际变量；可要求起草人将赔偿期限调整至 30天 以内，或由负责人正式修订模板说明/版本后再登记。"
+              }
+            ],
+            "issue_summary": {
+              "missing_key_values": 0,
+              "clause_risks": 1,
+              "over_cap": 1,
+              "explicit_gap": 0
+            },
+            "missing_key_variables": [],
+            "verdict": "CLAUSE_RISK",
+            "verdict_label": "存在条款风险（需法务复核）",
+            "registration_decision": "RISK_REVIEW",
+            "decision_reason": "关键变量已填齐，但正文存在 1 项条款风险（条款风险·正文期限超出说明栏推荐上限）；报告已锁定模板版本与提交正文，须法务复核确认后才可登记。",
+            "report_hash": "sha256:94b24da85379144694038e12092e70edf1dc850b45dbd014cd9b570aa200fa52",
+            "precheck_actor": "法务-责任预检",
+            "receipt_id": "RCP-93B21F92274F"
+          },
+          "report_hash": "sha256:94b24da85379144694038e12092e70edf1dc850b45dbd014cd9b570aa200fa52",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          },
+          "seal": "hmac-sha256:1f203e29dd1df2672eefd4ddf771bd581853f2f4ef8b5539c4b94cea81a4e93b",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 15,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-NEW-45",
+        "title": "新模板关联草稿·赔偿期限45天",
+        "filled_by": "甲",
+        "party": "新模板客户公司",
+        "amount": 3000000,
+        "template_version_id": "TPL-LIAB-CAP::v2.0",
+        "values": {
+          "赔偿期限": 45,
+          "赔偿上限金额": 600000,
+          "赔偿范围": "包括直接损失"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-NEW-45 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-NEW-45",
+          "draft_no": "DRAFT-0004",
+          "title": "新模板关联草稿·赔偿期限45天",
+          "filled_by": "甲",
+          "party": "新模板客户公司",
+          "amount": "3000000.0",
+          "template_version_id": "TPL-LIAB-CAP::v2.0",
+          "values": {
+            "赔偿期限": 45,
+            "赔偿上限金额": 600000,
+            "赔偿范围": "包括直接损失"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 600000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 16,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-NEW-45/precheck",
+      "body": {}
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板实例责任预检完成，风险报告与回执已生成",
+        "receipt": {
+          "receipt_id": "RCP-0B1D3BE782B0",
+          "report_id": "RPT-542E586491F6",
+          "draft_id": "DRF-NEW-45",
+          "template_version_id": "TPL-LIAB-CAP::v2.0",
+          "template_content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c",
+          "submitted_body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+          "verdict": "PASS",
+          "decision": "ALLOW",
+          "report": {
+            "report_id": "RPT-542E586491F6",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-NEW-45",
+              "draft_no": "DRAFT-0004",
+              "title": "新模板关联草稿·赔偿期限45天",
+              "filled_by": "甲",
+              "party": "新模板客户公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v2.0",
+              "version": "v2.0",
+              "owner": "陈负责人",
+              "released_at": "2026-12-02T01:50:56+00:00",
+              "content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 600000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 60.0,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 60 天（更正后；仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 45.0,
+                "guidance_recommended_max": 60.0,
+                "unit": "天",
+                "result": "within_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 60 天（更正后；仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 45,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 600000,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": "包括直接损失",
+                "state": "resolved_text"
+              }
+            ],
+            "findings": [],
+            "issue_summary": {
+              "missing_key_values": 0,
+              "clause_risks": 0,
+              "over_cap": 0,
+              "explicit_gap": 0
+            },
+            "missing_key_variables": [],
+            "verdict": "PASS",
+            "verdict_label": "预检通过",
+            "registration_decision": "ALLOW",
+            "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+            "report_hash": "sha256:14c95c9d6ac9b435e0b7f5559618677582e2f986daf558bd1583e37e511a5ca7",
+            "precheck_actor": "法务-责任预检",
+            "receipt_id": "RCP-0B1D3BE782B0"
+          },
+          "report_hash": "sha256:14c95c9d6ac9b435e0b7f5559618677582e2f986daf558bd1583e37e511a5ca7",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v2.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v2.0",
+            "owner": "陈负责人",
+            "released_at": "2026-12-02T01:50:56+00:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 60.0,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 60 天（更正后；仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c"
+          },
+          "seal": "hmac-sha256:938defe52d230f785c12df51a19ec9cf16b6a6fa282802eb5c0a4f68ff584e4f",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 17,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-GAP",
+        "title": "含明确约定空缺的草稿",
+        "filled_by": "法务演练",
+        "party": "空缺演示公司",
+        "amount": 900000,
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "values": {
+          "赔偿期限": 25,
+          "赔偿上限金额": 800000,
+          "赔偿范围": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-GAP 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-GAP",
+          "draft_no": "DRAFT-0005",
+          "title": "含明确约定空缺的草稿",
+          "filled_by": "法务演练",
+          "party": "空缺演示公司",
+          "amount": "900000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 25,
+            "赔偿上限金额": 800000,
+            "赔偿范围": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 18,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-GAP/precheck",
+      "body": {}
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板实例责任预检完成，风险报告与回执已生成",
+        "receipt": {
+          "receipt_id": "RCP-274858C16EBC",
+          "report_id": "RPT-AA339AFBAAE9",
+          "draft_id": "DRF-GAP",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "submitted_body_hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+          "verdict": "CLAUSE_RISK",
+          "decision": "RISK_REVIEW",
+          "report": {
+            "report_id": "RPT-AA339AFBAAE9",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-GAP",
+              "draft_no": "DRAFT-0005",
+              "title": "含明确约定空缺的草稿",
+              "filled_by": "法务演练",
+              "party": "空缺演示公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v1.0",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 25.0,
+                "guidance_recommended_max": 30.0,
+                "unit": "天",
+                "result": "within_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 25,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 800000,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+                "state": "explicit_gap"
+              }
+            ],
+            "findings": [
+              {
+                "finding_id": "F-GAP-赔偿范围",
+                "category": "clause_explicit_gap",
+                "category_label": "条款风险·合同明确约定的空缺",
+                "severity": "高风险",
+                "blocker": false,
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "variable_key": "赔偿范围",
+                "message": "正文对「赔偿范围口径」作出了明确的空缺约定（命中缺口表述：另行签订、明确约定、双方另行）。这是合同里*明确约定的空缺*，不是尚待填写的占位变量；该责任条款存在范围/上限约定不清风险，须由法务回查条款本身并复核。",
+                "evidence": {
+                  "body_excerpt": "赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+                  "submitted_value": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+                  "matched_patterns": [
+                    "另行签订",
+                    "明确约定",
+                    "双方另行"
+                  ],
+                  "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                  "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+                },
+                "action_hint": "法务复核该明确空缺是否可接受，必要时要求补充协议或改写条款。"
+              }
+            ],
+            "issue_summary": {
+              "missing_key_values": 0,
+              "clause_risks": 1,
+              "over_cap": 0,
+              "explicit_gap": 1
+            },
+            "missing_key_variables": [],
+            "verdict": "CLAUSE_RISK",
+            "verdict_label": "存在条款风险（需法务复核）",
+            "registration_decision": "RISK_REVIEW",
+            "decision_reason": "关键变量已填齐，但正文存在 1 项条款风险（条款风险·合同明确约定的空缺）；报告已锁定模板版本与提交正文，须法务复核确认后才可登记。",
+            "report_hash": "sha256:8b7711e2c179e4e8622bbb37cd64f204e64f2b84d44b43ef8bd6b725b88fe247",
+            "precheck_actor": "法务-责任预检",
+            "receipt_id": "RCP-274858C16EBC"
+          },
+          "report_hash": "sha256:8b7711e2c179e4e8622bbb37cd64f204e64f2b84d44b43ef8bd6b725b88fe247",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          },
+          "seal": "hmac-sha256:13d8e8387046cde2300d41390fb47f8cd6abff714be2cbda990ba5c18cb4d59d",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 19,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-GAP/register",
+      "body": {
+        "idempotency_key": "DRILL-REG-GAP-1",
+        "registrant": "张法务"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": false,
+        "replay": false,
+        "gate": "RISK_REVIEW",
+        "message": "报告存在条款风险（条款风险·合同明确约定的空缺×1），须法务回查条款风险并提交复核确认后才能登记。",
+        "draft": {
+          "draft_id": "DRF-GAP",
+          "draft_no": "DRAFT-0005",
+          "title": "含明确约定空缺的草稿",
+          "filled_by": "法务演练",
+          "party": "空缺演示公司",
+          "amount": "900000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 25,
+            "赔偿上限金额": 800000,
+            "赔偿范围": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+          "status": "已预检",
+          "last_receipt_id": "RCP-274858C16EBC",
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        },
+        "evidence": {
+          "evidence_ok": true,
+          "reusable": true,
+          "basis": "sealed_evidence_plus_live_crosscheck",
+          "crosscheck": "match",
+          "checks": {
+            "report_hash_match": true,
+            "seal_valid": true,
+            "template_snapshot_hash_match": true,
+            "body_hash_match": true,
+            "draft_binding_match": true,
+            "version_binding_match": true,
+            "live_crosscheck": true
+          },
+          "reasons": [],
+          "summary": "模板原文已恢复可读，旧版快照与原文哈希交叉一致；证据有效。"
+        },
+        "report": {
+          "report_id": "RPT-AA339AFBAAE9",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-GAP",
+            "draft_no": "DRAFT-0005",
+            "title": "含明确约定空缺的草稿",
+            "filled_by": "法务演练",
+            "party": "空缺演示公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 25.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 25,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 800000,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+              "state": "explicit_gap"
+            }
+          ],
+          "findings": [
+            {
+              "finding_id": "F-GAP-赔偿范围",
+              "category": "clause_explicit_gap",
+              "category_label": "条款风险·合同明确约定的空缺",
+              "severity": "高风险",
+              "blocker": false,
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "variable_key": "赔偿范围",
+              "message": "正文对「赔偿范围口径」作出了明确的空缺约定（命中缺口表述：另行签订、明确约定、双方另行）。这是合同里*明确约定的空缺*，不是尚待填写的占位变量；该责任条款存在范围/上限约定不清风险，须由法务回查条款本身并复核。",
+              "evidence": {
+                "body_excerpt": "赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+                "submitted_value": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+                "matched_patterns": [
+                  "另行签订",
+                  "明确约定",
+                  "双方另行"
+                ],
+                "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+                "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+              },
+              "action_hint": "法务复核该明确空缺是否可接受，必要时要求补充协议或改写条款。"
+            }
+          ],
+          "issue_summary": {
+            "missing_key_values": 0,
+            "clause_risks": 1,
+            "over_cap": 0,
+            "explicit_gap": 1
+          },
+          "missing_key_variables": [],
+          "verdict": "CLAUSE_RISK",
+          "verdict_label": "存在条款风险（需法务复核）",
+          "registration_decision": "RISK_REVIEW",
+          "decision_reason": "关键变量已填齐，但正文存在 1 项条款风险（条款风险·合同明确约定的空缺）；报告已锁定模板版本与提交正文，须法务复核确认后才可登记。",
+          "report_hash": "sha256:8b7711e2c179e4e8622bbb37cd64f204e64f2b84d44b43ef8bd6b725b88fe247",
+          "precheck_actor": "法务-责任预检",
+          "receipt_id": "RCP-274858C16EBC"
+        }
+      }
+    }
+  },
+  {
+    "seq": 20,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts",
+      "body": {
+        "draft_id": "DRF-TAMPER",
+        "title": "证据可核实性演练草稿",
+        "filled_by": "丙",
+        "party": "证据演练公司",
+        "amount": 700000,
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "values": {
+          "赔偿期限": 28,
+          "赔偿上限金额": 500000,
+          "赔偿范围": "包括直接损失"
+        }
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "合同实例草稿 DRF-TAMPER 已创建，正文已按绑定模板版本生成",
+        "item": {
+          "draft_id": "DRF-TAMPER",
+          "draft_no": "DRAFT-0006",
+          "title": "证据可核实性演练草稿",
+          "filled_by": "丙",
+          "party": "证据演练公司",
+          "amount": "700000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 28,
+            "赔偿上限金额": 500000,
+            "赔偿范围": "包括直接损失"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 28 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 500000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+          "status": "填写中",
+          "last_receipt_id": null,
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 21,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-TAMPER/precheck",
+      "body": {}
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板实例责任预检完成，风险报告与回执已生成",
+        "receipt": {
+          "receipt_id": "RCP-5A0311F5AE0B",
+          "report_id": "RPT-91FFE727B39E",
+          "draft_id": "DRF-TAMPER",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "submitted_body_hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+          "verdict": "PASS",
+          "decision": "ALLOW",
+          "report": {
+            "report_id": "RPT-91FFE727B39E",
+            "generated_at": "2026-12-02T01:50:56+00:00",
+            "schema": "template-instance-risk-report/v1",
+            "draft_ref": {
+              "draft_id": "DRF-TAMPER",
+              "draft_no": "DRAFT-0006",
+              "title": "证据可核实性演练草稿",
+              "filled_by": "丙",
+              "party": "证据演练公司"
+            },
+            "template_ref": {
+              "template_code": "TPL-LIAB-CAP",
+              "template_name": "赔偿责任期限与上限标准模板",
+              "template_version_id": "TPL-LIAB-CAP::v1.0",
+              "version": "v1.0",
+              "owner": "陈负责人",
+              "released_at": "2026-10-15T09:00:00+08:00",
+              "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "source_basis": "draft_bound_immutable_template_version_snapshot",
+              "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+            },
+            "submitted_body": {
+              "hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 28 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 500000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+              "source_basis": "post_submission_body"
+            },
+            "guidance_snapshot": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "cap_checks": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "actual": 28.0,
+                "guidance_recommended_max": 30.0,
+                "unit": "天",
+                "result": "within_cap",
+                "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              }
+            ],
+            "placeholder_analysis": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 28,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "submitted_value": 500000,
+                "state": "resolved_numeric"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "clause_id": "C1",
+                "clause_title": "第1条 赔偿责任与上限",
+                "rule_kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "submitted_value": "包括直接损失",
+                "state": "resolved_text"
+              }
+            ],
+            "findings": [],
+            "issue_summary": {
+              "missing_key_values": 0,
+              "clause_risks": 0,
+              "over_cap": 0,
+              "explicit_gap": 0
+            },
+            "missing_key_variables": [],
+            "verdict": "PASS",
+            "verdict_label": "预检通过",
+            "registration_decision": "ALLOW",
+            "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+            "report_hash": "sha256:106f22740765930570745ee9279ee37125e71952a9a5213af86a1e53da6cbec0",
+            "precheck_actor": "法务-责任预检",
+            "receipt_id": "RCP-5A0311F5AE0B"
+          },
+          "report_hash": "sha256:106f22740765930570745ee9279ee37125e71952a9a5213af86a1e53da6cbec0",
+          "template_snapshot": {
+            "version_id": "TPL-LIAB-CAP::v1.0",
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "guidance": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限",
+                "location": "模板说明栏",
+                "recommended_max": 30,
+                "unit": "天",
+                "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+                "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "location": "模板说明栏",
+                "required": true,
+                "unit": "元",
+                "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+                "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+              }
+            ],
+            "clauses": [
+              {
+                "clause_id": "C1",
+                "title": "第1条 赔偿责任与上限",
+                "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+              },
+              {
+                "clause_id": "C2",
+                "title": "第2条 提示与效力",
+                "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+              }
+            ],
+            "placeholders": [
+              {
+                "key": "赔偿期限",
+                "label": "赔偿期限（正文实际合同变量）",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "天",
+                "clause_id": "C1",
+                "guidance_key": "赔偿期限"
+              },
+              {
+                "key": "赔偿上限金额",
+                "label": "赔偿上限金额",
+                "kind": "fill",
+                "required": true,
+                "value_type": "number",
+                "unit": "元",
+                "clause_id": "C1",
+                "guidance_key": "赔偿上限金额"
+              },
+              {
+                "key": "赔偿范围",
+                "label": "赔偿范围口径",
+                "kind": "fill",
+                "required": true,
+                "value_type": "text",
+                "clause_id": "C1",
+                "gap_patterns": [
+                  "另行约定",
+                  "另行签订",
+                  "另行书面",
+                  "明确约定",
+                  "明确空缺",
+                  "不作约定",
+                  "不予约定",
+                  "暂不约定",
+                  "待补充协议",
+                  "双方另行"
+                ]
+              }
+            ],
+            "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          },
+          "seal": "hmac-sha256:6b42d0a846f9c9df955d8da9bcbfa25b77b3d756c782d06b2474d496095231de",
+          "interrupt_simulated": false,
+          "issued_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 22,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/content-availability",
+      "body": {
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "readable": false,
+        "reason": "旧版模板原文暂时不可读（演练故障）",
+        "actor": "演练控制"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板原文已标记为暂时不可读（仅可凭密封旧证据办理）",
+        "item": {
+          "version_id": "TPL-LIAB-CAP::v1.0",
+          "template_code": "TPL-LIAB-CAP",
+          "template_name": "赔偿责任期限与上限标准模板",
+          "version": "v1.0",
+          "owner": "陈负责人",
+          "released_at": "2026-10-15T09:00:00+08:00",
+          "guidance": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "clauses": [
+            {
+              "clause_id": "C1",
+              "title": "第1条 赔偿责任与上限",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+            },
+            {
+              "clause_id": "C2",
+              "title": "第2条 提示与效力",
+              "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+            }
+          ],
+          "placeholders": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "天",
+              "clause_id": "C1",
+              "guidance_key": "赔偿期限"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "元",
+              "clause_id": "C1",
+              "guidance_key": "赔偿上限金额"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "clause_id": "C1",
+              "gap_patterns": [
+                "另行约定",
+                "另行签订",
+                "另行书面",
+                "明确约定",
+                "明确空缺",
+                "不作约定",
+                "不予约定",
+                "暂不约定",
+                "待补充协议",
+                "双方另行"
+              ]
+            }
+          ],
+          "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "readable": false,
+          "correction_note": "旧版：说明栏赔偿期限推荐上限为 30 天。",
+          "created_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 23,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-JIA-25/register",
+      "body": {
+        "receipt_id": "RCP-EF3065D7875D",
+        "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+        "registrant": "张法务"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "replay": false,
+        "gate": "REGISTERED",
+        "message": "预检通过且证据有效，已依据模板实例风险报告登记合同。",
+        "contract": {
+          "id": 4,
+          "合同名称": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+          "签约主体": "华北智造设备有限公司",
+          "合同金额": "4800000.0",
+          "签署日期": "2026-12-02",
+          "登记编号": "",
+          "负责人": "张法务",
+          "生效版本": "v1.0",
+          "备注说明": "基于模板 赔偿责任期限与上限标准模板 v1.0 （TPL-LIAB-CAP::v1.0）的实例草稿 DRF-JIA-25 登记；预检结论：预检通过。",
+          "基于模板": "4",
+          "_precheck": {
+            "来源草稿": "DRF-JIA-25",
+            "填写人": "甲",
+            "预检报告编号": "RPT-17860F592BDA",
+            "预检回执号": "RCP-EF3065D7875D",
+            "模板版本ID": "TPL-LIAB-CAP::v1.0",
+            "模板版本": "v1.0",
+            "模板内容哈希": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "提交正文哈希": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+            "风险结论": "PASS",
+            "条款风险数": 0,
+            "缺值数": 0,
+            "证据依据": "sealed_old_precheck_evidence_snapshot",
+            "法务复核": {}
+          },
+          "预检报告编号": "RPT-17860F592BDA",
+          "预检回执号": "RCP-EF3065D7875D",
+          "模板版本ID": "TPL-LIAB-CAP::v1.0",
+          "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+          "风险结论": "PASS",
+          "status": "已确认",
+          "pending": false,
+          "abnormal": false
+        },
+        "registration": {
+          "registration_id": "REG-A8927DB6B2F5",
+          "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+          "draft_id": "DRF-JIA-25",
+          "receipt_id": "RCP-EF3065D7875D",
+          "contract_id": 4,
+          "outcome": "registered",
+          "evidence_basis": "sealed_old_precheck_evidence_snapshot",
+          "evidence_verified": 1,
+          "legal_review_json": "{}",
+          "message": "凭模板实例风险报告与可复核回执登记合同。",
+          "created_at": "2026-12-02T01:50:56+00:00"
+        },
+        "evidence": {
+          "evidence_ok": true,
+          "reusable": true,
+          "basis": "sealed_old_precheck_evidence_snapshot",
+          "crosscheck": "skipped_unreadable",
+          "checks": {
+            "report_hash_match": true,
+            "seal_valid": true,
+            "template_snapshot_hash_match": true,
+            "body_hash_match": true,
+            "draft_binding_match": true,
+            "version_binding_match": true,
+            "live_crosscheck": true
+          },
+          "reasons": [],
+          "summary": "模板原文暂时不可读：凭回执内密封的旧版预检证据（快照+哈希+印章）复核，证据可复核、可复用，可办原草稿。"
+        },
+        "report": {
+          "report_id": "RPT-17860F592BDA",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-JIA-25",
+            "draft_no": "DRAFT-0001",
+            "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+            "filled_by": "甲",
+            "party": "华北智造设备有限公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 25.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 25,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 800000,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": "包括因违约造成的直接损失及合理维权费用",
+              "state": "resolved_text"
+            }
+          ],
+          "findings": [],
+          "issue_summary": {
+            "missing_key_values": 0,
+            "clause_risks": 0,
+            "over_cap": 0,
+            "explicit_gap": 0
+          },
+          "missing_key_variables": [],
+          "verdict": "PASS",
+          "verdict_label": "预检通过",
+          "registration_decision": "ALLOW",
+          "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+          "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+          "precheck_actor": "法务-张",
+          "receipt_id": "RCP-EF3065D7875D"
+        }
+      }
+    }
+  },
+  {
+    "seq": 24,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-TAMPER/register",
+      "body": {
+        "receipt_id": "RCP-5A0311F5AE0B",
+        "idempotency_key": "DRILL-REG-TAMPER-1",
+        "registrant": "张法务"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": false,
+        "replay": false,
+        "gate": "EVIDENCE_UNVERIFIABLE",
+        "message": "模板原文不可读且旧版预检证据无法核实；已保留草稿已填正文并记录待核原因，请等待证据/原文恢复后再提交。",
+        "draft": {
+          "draft_id": "DRF-TAMPER",
+          "draft_no": "DRAFT-0006",
+          "title": "证据可核实性演练草稿",
+          "filled_by": "丙",
+          "party": "证据演练公司",
+          "amount": "700000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 28,
+            "赔偿上限金额": 500000,
+            "赔偿范围": "包括直接损失"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 28 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 500000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+          "status": "已预检",
+          "last_receipt_id": "RCP-5A0311F5AE0B",
+          "hold_reason": null,
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        },
+        "hold_reason": "待核原因：报告快照哈希不一致（报告可能被改动）",
+        "evidence": {
+          "evidence_ok": false,
+          "reusable": false,
+          "basis": "sealed_old_precheck_evidence_snapshot",
+          "crosscheck": "skipped_unreadable",
+          "checks": {
+            "report_hash_match": false,
+            "seal_valid": true,
+            "template_snapshot_hash_match": true,
+            "body_hash_match": true,
+            "draft_binding_match": true,
+            "version_binding_match": true,
+            "live_crosscheck": true
+          },
+          "reasons": [
+            "报告快照哈希不一致（报告可能被改动）"
+          ],
+          "summary": "模板原文暂时不可读：凭回执内密封的旧版预检证据（快照+哈希+印章）复核，证据无法核实，须保留已填正文并挂待核原因。"
+        },
+        "report": {
+          "report_id": "RPT-91FFE727B39E",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-TAMPER",
+            "draft_no": "DRAFT-0006",
+            "title": "证据可核实性演练草稿",
+            "filled_by": "丙",
+            "party": "证据演练公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 28 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 500000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 28.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 28,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 500000,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": "包括直接损失",
+              "state": "resolved_text"
+            }
+          ],
+          "findings": [
+            {
+              "finding_id": "F-DRILL-TAMPER",
+              "category": "clause_over_cap",
+              "category_label": "演练篡改内容",
+              "message": "这是演练中直接改写快照注入的内容，用于触发哈希校验失败。"
+            }
+          ],
+          "issue_summary": {
+            "missing_key_values": 0,
+            "clause_risks": 0,
+            "over_cap": 0,
+            "explicit_gap": 0
+          },
+          "missing_key_variables": [],
+          "verdict": "CLAUSE_RISK",
+          "verdict_label": "预检通过",
+          "registration_decision": "ALLOW",
+          "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+          "report_hash": "sha256:106f22740765930570745ee9279ee37125e71952a9a5213af86a1e53da6cbec0",
+          "precheck_actor": "法务-责任预检",
+          "receipt_id": "RCP-5A0311F5AE0B",
+          "decision": "RISK_REVIEW"
+        }
+      }
+    }
+  },
+  {
+    "seq": 25,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/drafts/DRF-TAMPER",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "item": {
+          "draft_id": "DRF-TAMPER",
+          "draft_no": "DRAFT-0006",
+          "title": "证据可核实性演练草稿",
+          "filled_by": "丙",
+          "party": "证据演练公司",
+          "amount": "700000.0",
+          "template_version_id": "TPL-LIAB-CAP::v1.0",
+          "values": {
+            "赔偿期限": 28,
+            "赔偿上限金额": 500000,
+            "赔偿范围": "包括直接损失"
+          },
+          "submitted_body": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 28 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 500000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括直接损失。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "body_hash": "sha256:eca6794fa21f4d4e09eaeb713970e87d370825aba8796df437963f4bdde29925",
+          "status": "登记受阻",
+          "last_receipt_id": "RCP-5A0311F5AE0B",
+          "hold_reason": "待核原因：报告快照哈希不一致（报告可能被改动）",
+          "created_at": "2026-12-02T01:50:56+00:00",
+          "updated_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 26,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/content-availability",
+      "body": {
+        "template_version_id": "TPL-LIAB-CAP::v1.0",
+        "readable": true,
+        "reason": "旧内容恢复",
+        "actor": "演练控制"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "message": "模板原文已恢复可读",
+        "item": {
+          "version_id": "TPL-LIAB-CAP::v1.0",
+          "template_code": "TPL-LIAB-CAP",
+          "template_name": "赔偿责任期限与上限标准模板",
+          "version": "v1.0",
+          "owner": "陈负责人",
+          "released_at": "2026-10-15T09:00:00+08:00",
+          "guidance": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "clauses": [
+            {
+              "clause_id": "C1",
+              "title": "第1条 赔偿责任与上限",
+              "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。"
+            },
+            {
+              "clause_id": "C2",
+              "title": "第2条 提示与效力",
+              "text": "第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。"
+            }
+          ],
+          "placeholders": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "天",
+              "clause_id": "C1",
+              "guidance_key": "赔偿期限"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "unit": "元",
+              "clause_id": "C1",
+              "guidance_key": "赔偿上限金额"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "clause_id": "C1",
+              "gap_patterns": [
+                "另行约定",
+                "另行签订",
+                "另行书面",
+                "明确约定",
+                "明确空缺",
+                "不作约定",
+                "不予约定",
+                "暂不约定",
+                "待补充协议",
+                "双方另行"
+              ]
+            }
+          ],
+          "body_template": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 {{赔偿期限}} 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 {{赔偿上限金额}} 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：{{赔偿范围}}。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+          "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+          "readable": true,
+          "correction_note": "旧版：说明栏赔偿期限推荐上限为 30 天。",
+          "created_at": "2026-12-02T01:50:56+00:00"
+        }
+      }
+    }
+  },
+  {
+    "seq": 27,
+    "request": {
+      "method": "POST",
+      "path": "/api/template-precheck/drafts/DRF-JIA-25/register",
+      "body": {
+        "receipt_id": "RCP-EF3065D7875D",
+        "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+        "registrant": "张法务"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "replay": true,
+        "gate": "IDEMPOTENT_REPLAY",
+        "message": "同一提交已受理过，本次为重发回放，仅登记一份合同。",
+        "contract": {
+          "id": 4,
+          "合同名称": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+          "签约主体": "华北智造设备有限公司",
+          "合同金额": "4800000.0",
+          "签署日期": "2026-12-02",
+          "登记编号": "",
+          "负责人": "张法务",
+          "生效版本": "v1.0",
+          "备注说明": "基于模板 赔偿责任期限与上限标准模板 v1.0 （TPL-LIAB-CAP::v1.0）的实例草稿 DRF-JIA-25 登记；预检结论：预检通过。",
+          "基于模板": "4",
+          "_precheck": {
+            "来源草稿": "DRF-JIA-25",
+            "填写人": "甲",
+            "预检报告编号": "RPT-17860F592BDA",
+            "预检回执号": "RCP-EF3065D7875D",
+            "模板版本ID": "TPL-LIAB-CAP::v1.0",
+            "模板版本": "v1.0",
+            "模板内容哈希": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "提交正文哈希": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+            "风险结论": "PASS",
+            "条款风险数": 0,
+            "缺值数": 0,
+            "证据依据": "sealed_old_precheck_evidence_snapshot",
+            "法务复核": {}
+          },
+          "预检报告编号": "RPT-17860F592BDA",
+          "预检回执号": "RCP-EF3065D7875D",
+          "模板版本ID": "TPL-LIAB-CAP::v1.0",
+          "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+          "风险结论": "PASS",
+          "status": "已确认",
+          "pending": false,
+          "abnormal": false
+        },
+        "registration": {
+          "registration_id": "REG-A8927DB6B2F5",
+          "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+          "draft_id": "DRF-JIA-25",
+          "receipt_id": "RCP-EF3065D7875D",
+          "contract_id": 4,
+          "outcome": "registered",
+          "evidence_basis": "sealed_old_precheck_evidence_snapshot",
+          "evidence_verified": 1,
+          "legal_review_json": "{}",
+          "message": "凭模板实例风险报告与可复核回执登记合同。",
+          "created_at": "2026-12-02T01:50:56+00:00"
+        },
+        "report": {
+          "report_id": "RPT-17860F592BDA",
+          "generated_at": "2026-12-02T01:50:56+00:00",
+          "schema": "template-instance-risk-report/v1",
+          "draft_ref": {
+            "draft_id": "DRF-JIA-25",
+            "draft_no": "DRAFT-0001",
+            "title": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+            "filled_by": "甲",
+            "party": "华北智造设备有限公司"
+          },
+          "template_ref": {
+            "template_code": "TPL-LIAB-CAP",
+            "template_name": "赔偿责任期限与上限标准模板",
+            "template_version_id": "TPL-LIAB-CAP::v1.0",
+            "version": "v1.0",
+            "owner": "陈负责人",
+            "released_at": "2026-10-15T09:00:00+08:00",
+            "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+            "source_basis": "draft_bound_immutable_template_version_snapshot",
+            "note": "本报告只引用草稿实际绑定并创建的模板版本；不读取、不混用模板族其他版本的同名变量说明。"
+          },
+          "submitted_body": {
+            "hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+            "text": "第1条 赔偿责任与上限\n1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 25 天计算，自违约行为发生之日起算。\n1.2 赔偿上限金额为人民币 800000 元；超过该上限的赔偿请求，另一方有权依据本条予以限制。\n1.3 赔偿范围包括因违约造成的直接损失及合理维权费用；赔偿范围的具体口径为：包括因违约造成的直接损失及合理维权费用。\n\n第2条 提示与效力\n2.1 本模板说明栏中的期限、金额仅为填写提示，不构成合同条款；合同权利义务以本正文提交后的实际约定为准。\n2.2 本模板条款经负责人审核发布；基于本模板登记合同前，须通过模板实例责任预检。",
+            "source_basis": "post_submission_body"
+          },
+          "guidance_snapshot": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限",
+              "location": "模板说明栏",
+              "recommended_max": 30,
+              "unit": "天",
+              "nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "location": "模板说明栏",
+              "required": true,
+              "unit": "元",
+              "nature": "关键变量提示：第1条赔偿上限金额必须填写具体数额，同一条下不得留空。",
+              "source_text": "【模板说明栏·填写提示】赔偿上限金额：按项目实际风险情况填写具体金额（关键变量，与赔偿期限同属第1条责任限制，未填写须标明待补）。"
+            }
+          ],
+          "cap_checks": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "actual": 25.0,
+              "guidance_recommended_max": 30.0,
+              "unit": "天",
+              "result": "within_cap",
+              "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+              "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+            }
+          ],
+          "placeholder_analysis": [
+            {
+              "key": "赔偿期限",
+              "label": "赔偿期限（正文实际合同变量）",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 25,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿上限金额",
+              "label": "赔偿上限金额",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "number",
+              "submitted_value": 800000,
+              "state": "resolved_numeric"
+            },
+            {
+              "key": "赔偿范围",
+              "label": "赔偿范围口径",
+              "clause_id": "C1",
+              "clause_title": "第1条 赔偿责任与上限",
+              "rule_kind": "fill",
+              "required": true,
+              "value_type": "text",
+              "submitted_value": "包括因违约造成的直接损失及合理维权费用",
+              "state": "resolved_text"
+            }
+          ],
+          "findings": [],
+          "issue_summary": {
+            "missing_key_values": 0,
+            "clause_risks": 0,
+            "over_cap": 0,
+            "explicit_gap": 0
+          },
+          "missing_key_variables": [],
+          "verdict": "PASS",
+          "verdict_label": "预检通过",
+          "registration_decision": "ALLOW",
+          "decision_reason": "关键变量齐全，正文未发现超推荐上限或明确空缺等责任条款风险，预检通过，可凭回执登记。",
+          "report_hash": "sha256:d20747c0e5165da9710d9c6a09079ae5ae675f496b097a876e5d9ecf4707d814",
+          "precheck_actor": "法务-张",
+          "receipt_id": "RCP-EF3065D7875D"
+        },
+        "evidence": null
+      }
+    }
+  },
+  {
+    "seq": 28,
+    "request": {
+      "method": "GET",
+      "path": "/api/contract?size=200",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": 1,
+            "status": "草稿",
+            "pending": true,
+            "abnormal": false,
+            "合同名称": "2026年度软件开发服务合同",
+            "签约主体": "北京智远科技有限公司",
+            "合同金额": 850000.0,
+            "签署日期": "2026-09-01",
+            "登记编号": "CONT-0001",
+            "负责人": "张法务",
+            "生效版本": "v1.0",
+            "备注说明": "首次签订，待扫描条款风险"
+          },
+          {
+            "id": 2,
+            "status": "待确认",
+            "pending": true,
+            "abnormal": true,
+            "合同名称": "数据中心运维服务协议",
+            "签约主体": "深圳数据通信息技术有限公司",
+            "合同金额": 1200000.0,
+            "签署日期": "2026-09-15",
+            "登记编号": "CONT-0002",
+            "负责人": "李法务",
+            "生效版本": "v1.0",
+            "备注说明": "含高风险条款，已标记异常"
+          },
+          {
+            "id": 3,
+            "status": "已确认",
+            "pending": false,
+            "abnormal": false,
+            "合同名称": "采购框架协议",
+            "签约主体": "上海贸易有限公司",
+            "合同金额": 560000.0,
+            "签署日期": "2026-08-20",
+            "登记编号": "CONT-0003",
+            "负责人": "王法务",
+            "生效版本": "v2.0",
+            "备注说明": "已确认并完成审批"
+          },
+          {
+            "id": 4,
+            "合同名称": "甲经办·软件开发赔偿责任合同（赔偿期限25天）",
+            "签约主体": "华北智造设备有限公司",
+            "合同金额": "4800000.0",
+            "签署日期": "2026-12-02",
+            "登记编号": "",
+            "负责人": "张法务",
+            "生效版本": "v1.0",
+            "备注说明": "基于模板 赔偿责任期限与上限标准模板 v1.0 （TPL-LIAB-CAP::v1.0）的实例草稿 DRF-JIA-25 登记；预检结论：预检通过。",
+            "基于模板": "4",
+            "_precheck": {
+              "来源草稿": "DRF-JIA-25",
+              "填写人": "甲",
+              "预检报告编号": "RPT-17860F592BDA",
+              "预检回执号": "RCP-EF3065D7875D",
+              "模板版本ID": "TPL-LIAB-CAP::v1.0",
+              "模板版本": "v1.0",
+              "模板内容哈希": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+              "提交正文哈希": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+              "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+              "风险结论": "PASS",
+              "条款风险数": 0,
+              "缺值数": 0,
+              "证据依据": "sealed_old_precheck_evidence_snapshot",
+              "法务复核": {}
+            },
+            "预检报告编号": "RPT-17860F592BDA",
+            "预检回执号": "RCP-EF3065D7875D",
+            "模板版本ID": "TPL-LIAB-CAP::v1.0",
+            "登记幂等键": "DRILL-REG-JIA-25-SAME-1",
+            "风险结论": "PASS",
+            "status": "已确认",
+            "pending": false,
+            "abnormal": false
+          }
+        ],
+        "total": 4,
+        "page": 1,
+        "size": 200
+      }
+    }
+  },
+  {
+    "seq": 29,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/registrations",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "items": [
+          {
+            "registration_id": "REG-A8927DB6B2F5",
+            "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+            "draft_id": "DRF-JIA-25",
+            "receipt_id": "RCP-EF3065D7875D",
+            "contract_id": 4,
+            "outcome": "registered",
+            "evidence_basis": "sealed_old_precheck_evidence_snapshot",
+            "evidence_verified": true,
+            "legal_review_json": "{}",
+            "message": "凭模板实例风险报告与可复核回执登记合同。",
+            "created_at": "2026-12-02T01:50:56+00:00",
+            "legal_review": {}
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  {
+    "seq": 30,
+    "request": {
+      "method": "GET",
+      "path": "/api/template-precheck/register-attempts?draft_id=DRF-JIA-25",
+      "body": null
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "items": [
+          {
+            "attempt_id": "ATT-84CD46A1A96D",
+            "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+            "draft_id": "DRF-JIA-25",
+            "receipt_id": "RCP-EF3065D7875D",
+            "outcome": "registered",
+            "gate": "REGISTERED",
+            "reason": "合同已登记（contract#4），证据依据：sealed_old_precheck_evidence_snapshot。",
+            "evidence_basis": "sealed_old_precheck_evidence_snapshot",
+            "contract_id": 4,
+            "request_json": "{\"receipt_id\": \"RCP-EF3065D7875D\", \"idempotency_key\": \"DRILL-REG-JIA-25-SAME-1\", \"registrant\": \"张法务\", \"legal_review\": null}",
+            "created_at": "2026-12-02T01:50:56+00:00"
+          },
+          {
+            "attempt_id": "ATT-BE932F09FEFD",
+            "idempotency_key": "DRILL-REG-JIA-25-SAME-1",
+            "draft_id": "DRF-JIA-25",
+            "receipt_id": "RCP-EF3065D7875D",
+            "outcome": "replayed",
+            "gate": "IDEMPOTENT_REPLAY",
+            "reason": "同一提交重发，返回已登记合同，未重复创建。",
+            "evidence_basis": "sealed_old_precheck_evidence_snapshot",
+            "contract_id": 4,
+            "request_json": "{\"receipt_id\": \"RCP-EF3065D7875D\", \"idempotency_key\": \"DRILL-REG-JIA-25-SAME-1\", \"registrant\": \"张法务\", \"legal_review\": null}",
+            "created_at": "2026-12-02T01:50:56+00:00"
+          }
+        ],
+        "total": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "started_at": "2026-12-02T01:50:56.626026+00:00",
+  "steps": {
+    "v1_before": {
+      "cap": 30,
+      "content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+    },
+    "v2_after_correction": {
+      "cap": 60.0,
+      "content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c"
+    },
+    "register_D1_first": {
+      "contract_id": 4,
+      "receipt_id": "RCP-EF3065D7875D",
+      "key": "DRILL-REG-JIA-25-SAME-1",
+      "evidence": {
+        "evidence_ok": true,
+        "reusable": true,
+        "basis": "sealed_old_precheck_evidence_snapshot",
+        "crosscheck": "skipped_unreadable",
+        "checks": {
+          "report_hash_match": true,
+          "seal_valid": true,
+          "template_snapshot_hash_match": true,
+          "body_hash_match": true,
+          "draft_binding_match": true,
+          "version_binding_match": true,
+          "live_crosscheck": true
+        },
+        "reasons": [],
+        "summary": "模板原文暂时不可读：凭回执内密封的旧版预检证据（快照+哈希+印章）复核，证据可复核、可复用，可办原草稿。"
+      }
+    },
+    "tamper_D6": {
+      "receipt_id": "RCP-5A0311F5AE0B",
+      "gate": "EVIDENCE_UNVERIFIABLE",
+      "hold_reason": "待核原因：报告快照哈希不一致（报告可能被改动）"
+    },
+    "register_D1_replay": {
+      "replay": true,
+      "contract_id": 4
+    },
+    "contract_audit": {
+      "contracts_same_key": 1,
+      "contracts_same_receipt": 1,
+      "drill_gated_contracts": [
+        [
+          4,
+          "DRILL-REG-JIA-25-SAME-1"
+        ]
+      ],
+      "d1_attempt_outcomes": [
+        "registered",
+        "replayed"
+      ]
+    }
+  },
+  "reports": {
+    "D1_JIA_25": {
+      "receipt_id": "RCP-EF3065D7875D",
+      "report_id": "RPT-17860F592BDA",
+      "verdict": "PASS",
+      "verdict_label": "预检通过",
+      "decision": "ALLOW",
+      "template_version_id": "TPL-LIAB-CAP::v1.0",
+      "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+      "submitted_body_hash": "sha256:5ba7a4ff37de0bcd6868d32cd07c1ccaafc33004ef7e2ec1ab9e7f54c78f6673",
+      "issue_summary": {
+        "missing_key_values": 0,
+        "clause_risks": 0,
+        "over_cap": 0,
+        "explicit_gap": 0
+      },
+      "findings": [],
+      "cap_checks": [
+        {
+          "key": "赔偿期限",
+          "label": "赔偿期限（正文实际合同变量）",
+          "actual": 25.0,
+          "guidance_recommended_max": 30.0,
+          "unit": "天",
+          "result": "within_cap",
+          "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+          "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+        }
+      ],
+      "missing_key_variables": [],
+      "seal": "hmac-sha256:dc80e7ee2bdc7498bc2018db0aa7f331e8c481b20edaa2255e75b2be45d0a240",
+      "issued_at": "2026-12-02T01:50:56+00:00"
+    },
+    "D2_MISSING": {
+      "register_gate": "BLOCK_MISSING"
+    },
+    "D3_OLD_45": {
+      "receipt_id": "RCP-93B21F92274F",
+      "report_id": "RPT-A0A5D58C9214",
+      "verdict": "CLAUSE_RISK",
+      "verdict_label": "存在条款风险（需法务复核）",
+      "decision": "RISK_REVIEW",
+      "template_version_id": "TPL-LIAB-CAP::v1.0",
+      "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+      "submitted_body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+      "issue_summary": {
+        "missing_key_values": 0,
+        "clause_risks": 1,
+        "over_cap": 1,
+        "explicit_gap": 0
+      },
+      "findings": [
+        {
+          "category": "clause_over_cap",
+          "category_label": "条款风险·正文期限超出说明栏推荐上限",
+          "severity": "中风险",
+          "clause": "第1条 赔偿责任与上限",
+          "variable": "赔偿期限",
+          "message": "说明栏「模板说明栏」给出的赔偿期限推荐上限为 30天，该期限仅是填写提示；但提交正文已明确约定赔偿期限为 45天，超出推荐上限 15天，提示条款风险，须法务复核或退回调整。",
+          "evidence": {
+            "body_excerpt": "1.1 除故意或重大过失外，任何一方就本合同项下违约行为向另一方承担赔偿责任的，赔偿期限按 45 天计算，自违约行为发生之日起算",
+            "body_value": 45.0,
+            "body_unit": "天",
+            "guidance_max": 30.0,
+            "guidance_unit": "天",
+            "guidance_excerpt": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。",
+            "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+            "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+            "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          }
+        }
+      ],
+      "cap_checks": [
+        {
+          "key": "赔偿期限",
+          "label": "赔偿期限（正文实际合同变量）",
+          "actual": 45.0,
+          "guidance_recommended_max": 30.0,
+          "unit": "天",
+          "result": "over_cap",
+          "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+          "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+        }
+      ],
+      "missing_key_variables": [],
+      "seal": "hmac-sha256:1f203e29dd1df2672eefd4ddf771bd581853f2f4ef8b5539c4b94cea81a4e93b",
+      "issued_at": "2026-12-02T01:50:56+00:00"
+    },
+    "D4_NEW_45": {
+      "receipt_id": "RCP-0B1D3BE782B0",
+      "report_id": "RPT-542E586491F6",
+      "verdict": "PASS",
+      "verdict_label": "预检通过",
+      "decision": "ALLOW",
+      "template_version_id": "TPL-LIAB-CAP::v2.0",
+      "template_content_hash": "sha256:71366f4b6b54842257d5314bfc7be5b3740f89a65f632e795403dd9e5278816c",
+      "submitted_body_hash": "sha256:1e875655bdbb3644b525cea2dcdeacc9894970a7bab1aa95e743a388e48a4a81",
+      "issue_summary": {
+        "missing_key_values": 0,
+        "clause_risks": 0,
+        "over_cap": 0,
+        "explicit_gap": 0
+      },
+      "findings": [],
+      "cap_checks": [
+        {
+          "key": "赔偿期限",
+          "label": "赔偿期限（正文实际合同变量）",
+          "actual": 45.0,
+          "guidance_recommended_max": 60.0,
+          "unit": "天",
+          "result": "within_cap",
+          "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+          "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 60 天（更正后；仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准）。"
+        }
+      ],
+      "missing_key_variables": [],
+      "seal": "hmac-sha256:938defe52d230f785c12df51a19ec9cf16b6a6fa282802eb5c0a4f68ff584e4f",
+      "issued_at": "2026-12-02T01:50:56+00:00"
+    },
+    "D5_EXPLICIT_GAP": {
+      "receipt_id": "RCP-274858C16EBC",
+      "report_id": "RPT-AA339AFBAAE9",
+      "verdict": "CLAUSE_RISK",
+      "verdict_label": "存在条款风险（需法务复核）",
+      "decision": "RISK_REVIEW",
+      "template_version_id": "TPL-LIAB-CAP::v1.0",
+      "template_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656",
+      "submitted_body_hash": "sha256:9a04a6aca9112baa1121959294960e032ef9f17af4237a051df28ca591f92697",
+      "issue_summary": {
+        "missing_key_values": 0,
+        "clause_risks": 1,
+        "over_cap": 0,
+        "explicit_gap": 1
+      },
+      "findings": [
+        {
+          "category": "clause_explicit_gap",
+          "category_label": "条款风险·合同明确约定的空缺",
+          "severity": "高风险",
+          "clause": "第1条 赔偿责任与上限",
+          "variable": "赔偿范围",
+          "message": "正文对「赔偿范围口径」作出了明确的空缺约定（命中缺口表述：另行签订、明确约定、双方另行）。这是合同里*明确约定的空缺*，不是尚待填写的占位变量；该责任条款存在范围/上限约定不清风险，须由法务回查条款本身并复核。",
+          "evidence": {
+            "body_excerpt": "赔偿范围的具体口径为：双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+            "submitted_value": "双方明确约定：赔偿范围及损失计算方式暂不在本正文约定，由双方另行签订补充协议确定",
+            "matched_patterns": [
+              "另行签订",
+              "明确约定",
+              "双方另行"
+            ],
+            "source_template_version_id": "TPL-LIAB-CAP::v1.0",
+            "source_content_hash": "sha256:771ad8147145d2f45cdad83b7d7a46043d9ef195095212c0b1eec43da5102656"
+          }
+        }
+      ],
+      "cap_checks": [
+        {
+          "key": "赔偿期限",
+          "label": "赔偿期限（正文实际合同变量）",
+          "actual": 25.0,
+          "guidance_recommended_max": 30.0,
+          "unit": "天",
+          "result": "within_cap",
+          "guidance_nature": "填写提示：说明栏期限是推荐上限，不是合同条款；正文以实际填写并提交的变量值为准。",
+          "guidance_source_text": "【模板说明栏·填写提示】赔偿期限：推荐上限 30 天（仅供起草填写参考；合同正文以第1条「赔偿期限」变量的实际约定为准，正文已明确且超过本上限的须提示风险）。"
+        }
+      ],
+      "missing_key_variables": [],
+      "seal": null,
+      "issued_at": null
+    }
+  },
+  "finished_at": "2026-12-02T01:50:56.761347+00:00",
+  "checks": [
+    {
+      "name": "后端健康检查",
+      "ok": true,
+      "detail": "{'ok': True, 'app': '合同风险条款审查台', 'modules': 18}"
+    },
+    {
+      "name": "旧模板 v1.0 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1 说明栏推荐上限=30天",
+      "ok": true,
+      "detail": "实际 30天"
+    },
+    {
+      "name": "v1 正文含同名变量 {{赔偿期限}}",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D1 草稿创建",
+      "ok": true,
+      "detail": "DRF-JIA-25"
+    },
+    {
+      "name": "D1 提交正文含 25 天实际变量",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预检回执已落库但响应被截断",
+      "ok": true,
+      "detail": "HTTP 503 / code=RESPONSE_INTERRUPTED_AFTER_RECEIPT"
+    },
+    {
+      "name": "从草稿找回回执（中断恢复）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "找回的回执与中断提示一致",
+      "ok": true,
+      "detail": "hint=RCP-EF3065D7875D recovered=RCP-EF3065D7875D"
+    },
+    {
+      "name": "D1 报告结论 PASS（25≤30）",
+      "ok": true,
+      "detail": "verdict=PASS"
+    },
+    {
+      "name": "D1 报告锁定 v1 版本与正文哈希",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按报告号回查报告成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按回执号复核回执成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "更正发布 v2.0",
+      "ok": true,
+      "detail": "TPL-LIAB-CAP::v2.0"
+    },
+    {
+      "name": "v2 说明栏上限=60天",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧版 v1 说明仍为 30 天且内容哈希未变",
+      "ok": true,
+      "detail": "hash unchanged=True"
+    },
+    {
+      "name": "新旧版本同名变量 key 均为 赔偿期限",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D2 结论 MISSING（关键值待补）",
+      "ok": true,
+      "detail": "missing=['赔偿上限金额', '赔偿范围']"
+    },
+    {
+      "name": "D2 标明同一条 C1 下未填变量",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D2 缺值登记被闸门拒绝",
+      "ok": true,
+      "detail": "预检报告结论为「关键值待补」：第1条 赔偿责任与上限·赔偿上限金额、第1条 赔偿责任与上限·赔偿范围口径；缺值不得办理登记。"
+    },
+    {
+      "name": "D3 结论 CLAUSE_RISK",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D3 提示正文45天超出说明上限30天",
+      "ok": true,
+      "detail": "actual=45.0"
+    },
+    {
+      "name": "D3 风险来源引用旧版 v1 原文/哈希",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D3 报告未被新模板 v2 的 60 天说明污染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D4 结论 PASS（45≤60）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D4 报告引用新模板 v2 原文/哈希",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D4 报告未混入旧版 v1 的 30 天说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D5 识别为明确约定空缺（条款风险/高风险）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D5 不算缺值（关键变量均有文本）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D5 未经法务复核不得直接登记",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D6 预检 PASS 并生成回执",
+      "ok": true,
+      "detail": "RCP-5A0311F5AE0B"
+    },
+    {
+      "name": "v1 已标记不可读",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D1 凭密封旧证据登记成功（无需等待）",
+      "ok": true,
+      "detail": "预检通过且证据有效，已依据模板实例风险报告登记合同。"
+    },
+    {
+      "name": "证据核验：不可读时走密封快照且全部校验通过",
+      "ok": true,
+      "detail": "模板原文暂时不可读：凭回执内密封的旧版预检证据（快照+哈希+印章）复核，证据可复核、可复用，可办原草稿。 (10ms)"
+    },
+    {
+      "name": "登记已写入合同模块并关联报告/回执/版本",
+      "ok": true,
+      "detail": "contract_id=4"
+    },
+    {
+      "name": "演练：直接改写 D6 已落库报告快照",
+      "ok": true,
+      "detail": "db=/workspace/backend/runtime/drill_precheck.sqlite3"
+    },
+    {
+      "name": "篡改证据被判定无法核实，登记中止",
+      "ok": true,
+      "detail": "报告快照哈希不一致（报告可能被改动）"
+    },
+    {
+      "name": "D6 已填正文保留且记录待核原因",
+      "ok": true,
+      "detail": "待核原因：报告快照哈希不一致（报告可能被改动）"
+    },
+    {
+      "name": "v1 已恢复可读",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重发为幂等回放且指向同一份合同",
+      "ok": true,
+      "detail": "first=4 replay=4"
+    },
+    {
+      "name": "同一幂等键仅登记 1 份合同",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "同一回执仅关联 1 份合同",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "本次演练闸门登记的合同仅 D1 一份（D2/D5/D6 均被拦）",
+      "ok": true,
+      "detail": "drill contracts=[(4, 'DRILL-REG-JIA-25-SAME-1')]"
+    },
+    {
+      "name": "预检登记表中该键仅 1 条 registered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D1 审计轨迹：1 次 registered + 1 次 replayed",
+      "ok": true,
+      "detail": "['registered', 'replayed']"
+    }
+  ]
+}

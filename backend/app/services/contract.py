@@ -57,6 +57,40 @@ class ContractService(BaseModuleService):
             return None
         return entry_result
 
+    def create_prechecked_contract(
+        self,
+        *,
+        values: dict[str, Any],
+        status: str,
+        abnormal: bool,
+    ) -> dict[str, Any]:
+        """凭模板实例风险报告与回执登记合同（预检子系统调用）。
+
+        与通用 ``_create_entry`` 不同：状态由预检闸门决定（PASS→已确认；
+        法务确认接受条款风险→待确认），并保留完整证据链字段 ``_precheck``。
+        """
+        with store.edit(self.MODULE):
+            rows = store.rows(self.MODULE)
+            entry = {
+                "id": max((int(row.get("id", 0)) for row in rows), default=0) + 1,
+            }
+            for field in self.LIST_FIELDS:
+                entry[field] = values.get(field, "")
+            precheck = values.get("_precheck")
+            if isinstance(precheck, dict):
+                entry["_precheck"] = precheck
+                # 把关键证据平铺到行上，便于通用列表与法务回查直接检索。
+                entry["预检报告编号"] = precheck.get("预检报告编号", "")
+                entry["预检回执号"] = precheck.get("预检回执号", "")
+                entry["模板版本ID"] = precheck.get("模板版本ID", "")
+                entry["登记幂等键"] = precheck.get("登记幂等键", "")
+                entry["风险结论"] = precheck.get("风险结论", "")
+            entry["status"] = status
+            entry["pending"] = status not in ("已确认", self.STATUS_ORDER[-1])
+            entry["abnormal"] = abnormal
+            rows.append(entry)
+            return entry
+
     # 与 compare 联动：返回当前合同的版本信息供比对
     def get_contract_versions(self) -> list[dict[str, Any]]:
         """返回所有已确认合同的版本列表，供版本比对模块使用。"""
